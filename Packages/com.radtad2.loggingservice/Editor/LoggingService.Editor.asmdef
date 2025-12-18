@@ -1,0 +1,10 @@
+{
+  "name": "LoggingService.Editor",
+  "references": [
+    "LoggingService"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

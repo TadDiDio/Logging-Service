@@ -1,0 +1,8 @@
+{
+  "name": "com.radtad2.loggingservice",
+  "displayName": "Logging Service",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "A convenient logging system for formatted and distributed logging.",
+  "author": { "name": "Tad DiDio" }
+}
