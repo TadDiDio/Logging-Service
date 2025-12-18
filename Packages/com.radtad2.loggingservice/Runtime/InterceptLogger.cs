@@ -38,7 +38,7 @@ namespace LoggingService
         /// Adds a custom log sink.
         /// </summary>
         /// <param name="sink">The sink to log to.</param>
-        public void AddLogSink(ILogHandler sink)
+        public void AddHandler(ILogHandler sink)
         {
             _sinks.Add(sink);
         }
@@ -47,7 +47,7 @@ namespace LoggingService
         /// Removes a custom log sink.
         /// </summary>
         /// <param name="sink">The sink to stop logging to.</param>
-        public void RemoveLogSink(ILogHandler sink)
+        public void RemoveHandler(ILogHandler sink)
         {
             _sinks.Remove(sink);
         }

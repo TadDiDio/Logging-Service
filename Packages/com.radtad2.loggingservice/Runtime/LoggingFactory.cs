@@ -18,7 +18,7 @@ namespace LoggingService
 
             if (keepUnityLogging)
             {
-                logger.AddLogSink(new UnityLogger(unityLogger));    
+                logger.AddHandler(new UnityLogger(unityLogger));    
             }
             
             logger.Enable();
